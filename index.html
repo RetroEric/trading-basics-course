@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<script>if(/iPhone|iPod|Android.*Mobile/i.test(navigator.userAgent))document.documentElement.classList.add("mobile-device");</script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#163d32">
+  <meta name="description" content="A focused three-day trading refresher for Eric. Learn, practice, and sharpen your decisions.">
+  <title>Trading Essentials | Eric's field guide</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23163d32'/%3E%3Cpath d='M16 44V28m16 15V16m16 22V23' stroke='%23dcecaa' stroke-width='7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="core.js"></script>
+  <script defer src="course.js"></script>
+  <script defer src="day1.js"></script>
+  <script defer src="day2.js"></script>
+  <script defer src="day3.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside id="sidebar" class="sidebar" aria-label="Course navigation"></aside>
+  <div class="workspace">
+    <header class="topbar"><button class="menu-button" id="menu-button" aria-label="Toggle navigation" aria-expanded="false">☰</button><span class="breadcrumb" id="breadcrumb">Your field guide</span><div class="top-meta"><span class="status-dot"></span><span id="save-status" role="status">Local course</span><button class="icon-button" id="export-top" title="Export your progress">Export progress ↗</button></div></header>
+    <section style="padding:12px 24px;background:#eef3e6">Progress saves in this browser. Export a backup to move between devices.</section>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span>Learn the mechanics. Test the assumptions. Keep the receipts.</span><a href="#/reference">Sources & reference</a></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog"><form method="dialog"><h2 id="dialog-title">Confirm</h2><p id="dialog-copy"></p><div class="button-row"><button value="cancel" class="button secondary">Cancel</button><button value="confirm" class="button danger">Continue</button></div></form></dialog>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <noscript><p>This local course needs JavaScript enabled for lessons, quizzes, and saved progress.</p></noscript>
+</body>
+</html>
